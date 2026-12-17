@@ -1,2 +1,50 @@
-# artifacts-rebirth
-Fabric mod: three artifacts, longspears, longbows and custom enchantments for Minecraft 26.1.x
+# Artifacts: Rebirth
+
+**Three artifacts, five longbows, seven longspears and four custom enchantments for Minecraft 26.1.x (Fabric).**
+
+一个围绕「神器」与「长柄武器」的 Fabric 模组：三把可成长的毕业武器、四种自定义附魔，以及一套能被按键触发的技能系统。
+
+- Modrinth：<https://modrinth.com/mod/artifacts-rebirth>
+- 支持版本：Minecraft 26.1 / 26.1.1 / 26.1.2（Fabric）
+
+## 内容
+
+### 三件神器
+
+| 武器 | 说明 |
+| --- | --- |
+| 烈焰长枪 | 伤害 10、攻速 1.1、触及 +1。合成即满级附魔；技能「烈焰风暴」为冲刺斩。潜行 + 右键格挡，右键投掷。 |
+| 末影长弓 | 箭矢伤害 +6。合成即满级附魔，自带「万箭齐发」。 |
+| 重剑 | 伤害 9、攻速 1.2，保留重锤的全部坠击机制。合成即满级附魔，可格挡、可透击，技能「重锤之歌」。 |
+| 王者·神器终焉 | 三神器横排合成。伤害 40、攻速 1.8，四档技能轮盘（重锤之歌 / 万箭齐发 / 烈焰风暴 / 神器终焉），终焉召唤三把神器以三角阵砸落，500 点伤害、100 格半径。 |
+
+### 装备线
+
+- 七种材质的长枪（木 / 石 / 铜 / 铁 / 金 / 钻石 / 下界合金）
+- 五种长弓（木 / 金 / 钻石 / 下界合金 / 末影）
+- 四种自定义附魔：格挡、透击、重击、万箭齐发
+
+### 其他
+
+- 独立成就页，12 个成就，完成时走原版右上角弹窗
+- 内置帕秋莉手册（推荐安装 Patchouli，不装不会崩）
+- 技能键可在「按键绑定」里单独改
+
+## 安装
+
+1. 安装 Fabric Loader ≥ 0.19.5
+2. 放入依赖：Fabric API ≥ 0.144.0+26.1、GeckoLib ≥ 5.5（必选）
+3. 可选：Patchouli（游戏内手册）
+4. 把本模组 jar 放进 `mods` 目录
+
+客户端与服务端都需要安装。
+
+## 版本线
+
+- `2.0-pre` / `2.0-Dev*`：26.1.x 测试线，最新开发内容
+- `1.0New`：1.21 正式版
+- `1.0New-1.21.11`：1.21.11 移植，不再维护
+
+## 许可证
+
+MIT
