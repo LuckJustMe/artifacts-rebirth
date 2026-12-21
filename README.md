@@ -12,7 +12,7 @@ A boss-driven adventure mod: three artifacts, three bosses with their own dungeo
 | 平台 | Minecraft | 版本 | 状态 |
 | --- | --- | --- | --- |
 | Fabric | 26.1 / 26.1.1 / 26.1.2 | 3.0.0 | 主线 |
-| Forge | 1.20.1 | 3.0.0 | 与主线同步更新 |
+| Forge | 1.20.1 | 3.0.1 | 与主线同步更新 |
 
 1.20.1 Forge 版是因为市面上大部分冒险 RPG 整合包都停在这个版本，内容与 26.1 Fabric 版一致。
 
@@ -22,7 +22,8 @@ A boss-driven adventure mod: three artifacts, three bosses with their own dungeo
 
 | 版本 | 游戏版本 | 说明 |
 | --- | --- | --- |
-| [3.0.0 Forge](../../releases/tag/v3.0.0-forge) | 1.20.1 Forge | 最新，1.20.1 正式版 |
+| [3.0.1 Forge](../../releases/tag/v3.0.1-forge) | 1.20.1 Forge | 最新，Boss 平衡修复 |
+| [3.0.0 Forge](../../releases/tag/v3.0.0-forge) | 1.20.1 Forge | 首个 1.20.1 正式版（Boss 强度过高） |
 | [2.0](../../releases/tag/v2.0) | 26.1.x Fabric | 26.1 线的旧正式版 |
 | [1.0New](../../releases/tag/v1.0New) | 26.1.x Fabric | 仅修 bug |
 | [1.0New-1.21.11](../../releases/tag/v1.0New-1.21.11) | 1.21.11 Fabric | 移植版，不再维护 |
@@ -35,7 +36,7 @@ A boss-driven adventure mod: three artifacts, three bosses with their own dungeo
 
 | Boss | 结构 | 说明 |
 | --- | --- | --- |
-| 末影弓之王 | 末影弓塔（末地外岛，1200 格外） | 骑骷髅马，箭伤是末影长弓的两倍；每 60 秒一次 35 伤害冲撞把你撞飞，之后硬直 10 秒 —— 那是你的剑窗口 |
+| 末影弓之王 | 末影弓塔（末地外岛，1200 格外） | 骑骷髅马，箭伤约为末影长弓两倍；每 60 秒一次冲撞把你撞飞，之后硬直 10 秒 —— 那是你的剑窗口 |
 | 烈焰勇者 | 烈焰角斗场（下界） | 火焰免疫，熔岩喷泉、旋斩；二阶段放出双引燃法阵 |
 | 元素法师 | 元素圣殿（主世界） | 保持 12 格距离，元素弹、符文阵；二阶段十六格大仪 |
 
