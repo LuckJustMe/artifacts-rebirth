@@ -11,8 +11,8 @@ A boss-driven adventure mod: three artifacts, three bosses with their own dungeo
 
 | 平台 | Minecraft | 版本 | 状态 |
 | --- | --- | --- | --- |
-| Fabric | 26.1 / 26.1.1 / 26.1.2 | 3.0.0 | 主线 |
-| Forge | 1.20.1 | 3.0.1 | 与主线同步更新 |
+| Fabric | 26.1 / 26.1.1 / 26.1.2 | 3.0.2 | 主线 |
+| Forge | 1.20.1 | 3.0.2 | 与主线同步更新 |
 
 1.20.1 Forge 版是因为市面上大部分冒险 RPG 整合包都停在这个版本，内容与 26.1 Fabric 版一致。
 
@@ -22,7 +22,10 @@ A boss-driven adventure mod: three artifacts, three bosses with their own dungeo
 
 | 版本 | 游戏版本 | 说明 |
 | --- | --- | --- |
-| [3.0.1 Forge](../../releases/tag/v3.0.1-forge) | 1.20.1 Forge | 最新，Boss 平衡修复 |
+| [3.0.2 Fabric](../../releases/tag/v3.0.2-fabric) | 26.1.x Fabric | 最新，400 格击飞修复 |
+| [3.0.2 Forge](../../releases/tag/v3.0.2-forge) | 1.20.1 Forge | 最新，400 格击飞修复 |
+| [3.0.1 Fabric](../../releases/tag/v3.0.1-fabric) | 26.1.x Fabric | Boss 平衡修复 |
+| [3.0.1 Forge](../../releases/tag/v3.0.1-forge) | 1.20.1 Forge | Boss 平衡修复 |
 | [3.0.0 Forge](../../releases/tag/v3.0.0-forge) | 1.20.1 Forge | 首个 1.20.1 正式版（Boss 强度过高） |
 | [2.0](../../releases/tag/v2.0) | 26.1.x Fabric | 26.1 线的旧正式版 |
 | [1.0New](../../releases/tag/v1.0New) | 26.1.x Fabric | 仅修 bug |
